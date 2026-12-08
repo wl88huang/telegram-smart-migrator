@@ -1,8 +1,63 @@
-# Telegram Travel Migrator V1.1.1
+# Telegram Smart Migrator
 
-[Traditional Chinese guide](README.md) · [Upgrade from V1.1](docs/UPGRADE-1.1.1.zh-TW.md) · [Acceptance checklist](docs/ACCEPTANCE.zh-TW.md)
+A free, open-source, privacy-first tool for organizing and migrating Telegram archives.
 
-A local PySide6 application that reads a private Telegram broadcast channel, organizes its travel messages, and copies them to a confirmed private Topics supergroup. It runs on Windows with Python 3.12 and Telethon. It keeps source activity read-only and preserves album batches and the server's original forwarding information whenever available.
+![Version](https://img.shields.io/badge/Version-V1.1.1-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Tests](https://img.shields.io/badge/Tests-79%20Passed-brightgreen)
+![GitHub Stars](https://img.shields.io/github/stars/wl88huang/telegram-smart-migrator)
+
+[繁體中文](README.md) · [Download Latest Release](https://github.com/wl88huang/telegram-smart-migrator/releases/latest)
+
+## 📖 About
+
+Turn scattered Telegram messages, photos, videos, links, and documents into organized Telegram Topics.
+
+Telegram Smart Migrator supports local OCR, multilingual recognition, album preservation, incremental migration, reclassification, and integrity verification without requiring paid AI APIs.
+
+## 🎯 Use Cases
+
+| Use Case | Content |
+|---|---|
+| ✈️ Travel | Attractions, restaurants, hotels, transportation |
+| 📈 Finance | Market news, stocks, investment notes |
+| 🤖 AI & Development | GitHub repositories, AI tools, technical articles |
+| 🍜 Food | Restaurants, recipes, food collections |
+| 🛍️ Shopping | Products, discounts, price comparisons |
+| 📚 Knowledge Management | Books, tutorials, research |
+| 💼 Work | Documents, notes, reference materials |
+
+The current version focuses on automated travel classification. Other use cases can be organized through manual classification and reclassification. Dedicated automatic classification templates are planned for future releases.
+
+## ✨ Features
+
+- Free and open source under the MIT License
+- Local-first processing
+- No paid AI API required
+- Traditional Chinese, Simplified Chinese, English, Japanese, and Korean OCR
+- Optional NVIDIA CUDA acceleration
+- Telegram Topics management
+- Album and attachment preservation
+- Incremental scanning and resumable migration
+- Message reclassification
+- Duplicate prevention and integrity verification
+- Local SQLite storage and backup
+
+## 📊 Real-World Testing
+
+| Test | Result |
+|---|---:|
+| Messages migrated | 411 |
+| Messages with verified attachments | 336 |
+| Automated regression tests | 79 / 79 passed |
+| Windows CI | ✅ Passed |
+| Ubuntu CI | ✅ Passed |
+
+## 🖥️ Screenshots
+
+![Classification Preview](docs/screenshots/synthetic-review.png)
+
 
 ## Install and use
 
