@@ -24,7 +24,7 @@ For optional type classification, install `requirements-semantic.txt` in the app
 
 ## Development
 
-Run `acceptance.bat` for the local test suite and GUI check or `build-zip.bat` to build the Windows archive. Read the [verification report](docs/TEST-REPORT.zh-TW.md) for the environments and outcomes actually checked, and [third-party notices](docs/THIRD-PARTY.md) for dependencies and license details. This repository remains private.
+Run `acceptance.bat` for the local test suite and GUI check or `build-zip.bat` to build the Windows archive. Read the [verification report](docs/TEST-REPORT.zh-TW.md) for the environments and outcomes actually checked, and [third-party notices](docs/THIRD-PARTY.md) for dependencies and license details. 
 
 ## License
 
