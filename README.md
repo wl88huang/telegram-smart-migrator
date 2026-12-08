@@ -1,8 +1,60 @@
-# Telegram Travel Migrator V1.1.1
+# Telegram Smart Migrator
 
-[English](README.en.md) · [V1.1.1 升級指南](docs/UPGRADE-1.1.1.zh-TW.md) · [舊版 V1.0 升級指南](docs/UPGRADE.zh-TW.md) · [本機驗收](docs/ACCEPTANCE.zh-TW.md) · [測試報告](docs/TEST-REPORT.zh-TW.md)
+免費、開源、隱私優先的 Telegram 智慧分類與搬移工具。
 
-在 Windows 本機讀取私人 Telegram 廣播頻道，整理旅遊資料並以 Telegram 原生方式複製到指定的私人 Topics 群組。應用程式保存本機 SQLite 紀錄、支援中斷續傳，也能匯出原始清單、附件及完整性報告。
+![Version](https://img.shields.io/badge/Version-V1.1.1-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Tests](https://img.shields.io/badge/Tests-79%20Passed-brightgreen)
+![GitHub Stars](https://img.shields.io/github/stars/wl88huang/telegram-smart-migrator)
+
+[English](README.en.md) · [下載最新版本](https://github.com/wl88huang/telegram-smart-migrator/releases/latest) · [V1.1.1 升級指南](docs/UPGRADE-1.1.1.zh-TW.md) · [本機驗收](docs/ACCEPTANCE.zh-TW.md) · [測試報告](docs/TEST-REPORT.zh-TW.md)
+
+## 📖 專案介紹
+
+將散落在 Telegram 中的訊息、圖片、影片、連結及文件，整理成井然有序的 Topics 主題分類。
+
+支援本機 OCR、多語言辨識、完整相簿搬移、重新分類、斷點續傳及資料完整性驗證，無須使用付費 AI API。
+
+## 🎯 適合哪些使用情境？
+
+| 使用情境 | 整理內容 |
+|---|---|
+| ✈️ 旅遊收藏 | 景點、美食、住宿、交通 |
+| 📈 投資理財 | 股票資訊、財經新聞、投資筆記 |
+| 🤖 AI 與開發工具 | GitHub 專案、AI 工具、技術文章 |
+| 🍜 美食收藏 | 餐廳、食譜、待訪清單 |
+| 🛍️ 購物收藏 | 商品資訊、優惠、比價 |
+| 📚 知識管理 | 教學、書籍、研究資料 |
+| 💼 工作資料 | 文件、工作筆記、參考資料 |
+
+目前版本以旅遊智慧分類為主，其他情境可透過手動分類及重新分類功能整理。各情境專屬的自動分類範本將於未來版本逐步加入。
+
+## ✨ 核心功能
+
+- 🆓 完全免費，MIT 開源授權
+- 🔒 本機資料處理，不需要付費 AI API
+- 🌏 繁中、簡中、英文、日文、韓文 OCR
+- 🚀 支援 NVIDIA CUDA 加速
+- 📂 Telegram Topics 主題管理
+- 🖼️ 保留完整相簿及附件
+- 🔄 增量掃描與斷點續傳
+- 🏷️ 已搬移訊息重新分類
+- 🛡️ 防止重複搬移及資料完整性驗證
+- 💾 SQLite 本機資料管理與備份
+
+## 📊 實際測試成果
+
+| 測試項目 | 結果 |
+|---|---:|
+| 實際搬移訊息 | 411 則 |
+| 附件核對 | 336 則含附件訊息 |
+| 自動化測試 | 79 / 79 通過 |
+| Windows CI | ✅ 通過 |
+| Ubuntu CI | ✅ 通過 |
+
+## 🖥️ 操作介面
+
 
 ![分類預覽合成範例](docs/screenshots/synthetic-review.png)
 
